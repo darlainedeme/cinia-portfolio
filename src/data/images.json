@@ -210,6 +210,120 @@
           "avif": "images/alma-partida/05-1600.avif"
         }
       ]
+    },
+    {
+      "id": "06",
+      "alt": "Six figures line the shoreline in lime leggings, grey knitwear, rust trunks and tailored pieces.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/alma-partida/06-320.webp",
+          "avif": "images/alma-partida/06-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/alma-partida/06-480.webp",
+          "avif": "images/alma-partida/06-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/alma-partida/06-768.webp",
+          "avif": "images/alma-partida/06-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/alma-partida/06-1200.webp",
+          "avif": "images/alma-partida/06-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "alt": "Against a coral wall, a model in muted layers carries a towering arrangement of red flowers on one shoulder.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/alma-partida/07-320.webp",
+          "avif": "images/alma-partida/07-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/alma-partida/07-480.webp",
+          "avif": "images/alma-partida/07-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/alma-partida/07-768.webp",
+          "avif": "images/alma-partida/07-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/alma-partida/07-1200.webp",
+          "avif": "images/alma-partida/07-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "alt": "Dancers in lime, scarlet and cream lean into a chain of gestures outside an iron gate on a mosaic pavement.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/alma-partida/08-320.webp",
+          "avif": "images/alma-partida/08-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/alma-partida/08-480.webp",
+          "avif": "images/alma-partida/08-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/alma-partida/08-768.webp",
+          "avif": "images/alma-partida/08-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/alma-partida/08-1200.webp",
+          "avif": "images/alma-partida/08-1200.avif"
+        }
+      ]
     }
   ],
   "a-face-in-colour": [
@@ -392,6 +506,82 @@
           "avif": "images/a-face-in-colour/04-1440.avif"
         }
       ]
+    },
+    {
+      "id": "05",
+      "alt": "A sideways close-up reveals lips shaded from a bright magenta outline to icy blue at the centre.",
+      "width": 1777,
+      "height": 2369,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/a-face-in-colour/05-320.webp",
+          "avif": "images/a-face-in-colour/05-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/a-face-in-colour/05-480.webp",
+          "avif": "images/a-face-in-colour/05-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/a-face-in-colour/05-768.webp",
+          "avif": "images/a-face-in-colour/05-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/a-face-in-colour/05-1200.webp",
+          "avif": "images/a-face-in-colour/05-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "alt": "Silvery brows and violet eyelids frame a close portrait above metallic, finely lined lips.",
+      "width": 2229,
+      "height": 2972,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/a-face-in-colour/06-320.webp",
+          "avif": "images/a-face-in-colour/06-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/a-face-in-colour/06-480.webp",
+          "avif": "images/a-face-in-colour/06-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/a-face-in-colour/06-768.webp",
+          "avif": "images/a-face-in-colour/06-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/a-face-in-colour/06-1200.webp",
+          "avif": "images/a-face-in-colour/06-1200.avif"
+        }
+      ]
     }
   ],
   "monte-das-oliveiras": [
@@ -558,6 +748,44 @@
           "height": 1920,
           "webp": "images/monte-das-oliveiras/04-1440.webp",
           "avif": "images/monte-das-oliveiras/04-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "alt": "Jewelled fingers emerge from cream lace above brown boots filled with olive branches.",
+      "width": 3072,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/monte-das-oliveiras/05-320.webp",
+          "avif": "images/monte-das-oliveiras/05-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/monte-das-oliveiras/05-480.webp",
+          "avif": "images/monte-das-oliveiras/05-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/monte-das-oliveiras/05-768.webp",
+          "avif": "images/monte-das-oliveiras/05-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/monte-das-oliveiras/05-1200.webp",
+          "avif": "images/monte-das-oliveiras/05-1200.avif"
         }
       ]
     }
@@ -742,6 +970,44 @@
           "avif": "images/arc/04-1440.avif"
         }
       ]
+    },
+    {
+      "id": "05",
+      "alt": "A strand of jagged black beads runs from a platinum-haired model’s ear across the bare shoulder.",
+      "width": 1440,
+      "height": 1920,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/arc/05-320.webp",
+          "avif": "images/arc/05-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/arc/05-480.webp",
+          "avif": "images/arc/05-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/arc/05-768.webp",
+          "avif": "images/arc/05-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/arc/05-1200.webp",
+          "avif": "images/arc/05-1200.avif"
+        }
+      ]
     }
   ],
   "marina-sena": [
@@ -922,6 +1188,158 @@
           "height": 1802,
           "webp": "images/marina-sena/04-1440.webp",
           "avif": "images/marina-sena/04-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "alt": "Marina Sena rests between tree roots, one arm curved across her face above a green printed dress.",
+      "width": 1440,
+      "height": 1802,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/marina-sena/05-320.webp",
+          "avif": "images/marina-sena/05-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/marina-sena/05-480.webp",
+          "avif": "images/marina-sena/05-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/marina-sena/05-768.webp",
+          "avif": "images/marina-sena/05-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1502,
+          "webp": "images/marina-sena/05-1200.webp",
+          "avif": "images/marina-sena/05-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "alt": "Marina Sena stands on a narrow grass path in a dark, softly draped look against tropical foliage.",
+      "width": 1440,
+      "height": 1802,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/marina-sena/06-320.webp",
+          "avif": "images/marina-sena/06-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/marina-sena/06-480.webp",
+          "avif": "images/marina-sena/06-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/marina-sena/06-768.webp",
+          "avif": "images/marina-sena/06-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1502,
+          "webp": "images/marina-sena/06-1200.webp",
+          "avif": "images/marina-sena/06-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "alt": "In a textured gold dress, Marina Sena raises one arm into shafts of sunlight between the roots.",
+      "width": 1440,
+      "height": 1802,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/marina-sena/07-320.webp",
+          "avif": "images/marina-sena/07-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/marina-sena/07-480.webp",
+          "avif": "images/marina-sena/07-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/marina-sena/07-768.webp",
+          "avif": "images/marina-sena/07-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1502,
+          "webp": "images/marina-sena/07-1200.webp",
+          "avif": "images/marina-sena/07-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "alt": "A figure in a flowing printed dress follows a curved strip of grass through a lily pond.",
+      "width": 1440,
+      "height": 1802,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/marina-sena/08-320.webp",
+          "avif": "images/marina-sena/08-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/marina-sena/08-480.webp",
+          "avif": "images/marina-sena/08-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/marina-sena/08-768.webp",
+          "avif": "images/marina-sena/08-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1502,
+          "webp": "images/marina-sena/08-1200.webp",
+          "avif": "images/marina-sena/08-1200.avif"
         }
       ]
     }
@@ -1151,6 +1569,44 @@
           "avif": "images/gq-hype/05-1440.avif"
         }
       ]
+    },
+    {
+      "id": "06",
+      "alt": "Lucas Pinheiro stands in an all-black outfit beside a white column and a high, curtained window.",
+      "width": 2250,
+      "height": 2815,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/gq-hype/06-320.webp",
+          "avif": "images/gq-hype/06-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/gq-hype/06-480.webp",
+          "avif": "images/gq-hype/06-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/gq-hype/06-768.webp",
+          "avif": "images/gq-hype/06-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1501,
+          "webp": "images/gq-hype/06-1200.webp",
+          "avif": "images/gq-hype/06-1200.avif"
+        }
+      ]
     }
   ],
   "bananarrara": [
@@ -1376,6 +1832,803 @@
           "height": 1800,
           "webp": "images/bananarrara/05-1440.webp",
           "avif": "images/bananarrara/05-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "alt": "Heart-print socks, pink shoes and a striped tie surround tattooed knees on a stack of red crates.",
+      "width": 1440,
+      "height": 1800,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/bananarrara/06-320.webp",
+          "avif": "images/bananarrara/06-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/bananarrara/06-480.webp",
+          "avif": "images/bananarrara/06-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/bananarrara/06-768.webp",
+          "avif": "images/bananarrara/06-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/bananarrara/06-1200.webp",
+          "avif": "images/bananarrara/06-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "alt": "Banana-shaped jewellery frames a model’s face above a printed shirt and in front of stacked drinks crates.",
+      "width": 1440,
+      "height": 1800,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/bananarrara/07-320.webp",
+          "avif": "images/bananarrara/07-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/bananarrara/07-480.webp",
+          "avif": "images/bananarrara/07-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/bananarrara/07-768.webp",
+          "avif": "images/bananarrara/07-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/bananarrara/07-1200.webp",
+          "avif": "images/bananarrara/07-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "alt": "A model in a dark jacket and an open white shirt holds a woven handbag by its shell-trimmed handle.",
+      "width": 1440,
+      "height": 1800,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/bananarrara/08-320.webp",
+          "avif": "images/bananarrara/08-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/bananarrara/08-480.webp",
+          "avif": "images/bananarrara/08-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/bananarrara/08-768.webp",
+          "avif": "images/bananarrara/08-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/bananarrara/08-1200.webp",
+          "avif": "images/bananarrara/08-1200.avif"
+        }
+      ]
+    }
+  ],
+  "numero-sport": [
+    {
+      "id": "01",
+      "alt": "Lucas Pinheiro Braathen stands among brightly layered skiwear and cords on the rocky Numéro Sport cover.",
+      "width": 2717,
+      "height": 3396,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/numero-sport/01-320.webp",
+          "avif": "images/numero-sport/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/numero-sport/01-480.webp",
+          "avif": "images/numero-sport/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/numero-sport/01-768.webp",
+          "avif": "images/numero-sport/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/numero-sport/01-1200.webp",
+          "avif": "images/numero-sport/01-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "A motion-blurred figure in white shorts, a blue sleeve and a red sock strides across the rocks.",
+      "width": 3277,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/numero-sport/02-320.webp",
+          "avif": "images/numero-sport/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/numero-sport/02-480.webp",
+          "avif": "images/numero-sport/02-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/numero-sport/02-768.webp",
+          "avif": "images/numero-sport/02-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/numero-sport/02-1200.webp",
+          "avif": "images/numero-sport/02-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "Blue and yellow quilted layers bunch over bare feet beside coloured cords on the sand.",
+      "width": 3277,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/numero-sport/03-320.webp",
+          "avif": "images/numero-sport/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/numero-sport/03-480.webp",
+          "avif": "images/numero-sport/03-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/numero-sport/03-768.webp",
+          "avif": "images/numero-sport/03-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/numero-sport/03-1200.webp",
+          "avif": "images/numero-sport/03-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "Lucas Pinheiro Braathen stands above the sea in wide black trousers with a floral jacket over one shoulder.",
+      "width": 3277,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/numero-sport/04-320.webp",
+          "avif": "images/numero-sport/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/numero-sport/04-480.webp",
+          "avif": "images/numero-sport/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/numero-sport/04-768.webp",
+          "avif": "images/numero-sport/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/numero-sport/04-1200.webp",
+          "avif": "images/numero-sport/04-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "alt": "A curl falls across Lucas Pinheiro Braathen’s eye above a dark jacket patterned with red flowers.",
+      "width": 2874,
+      "height": 3592,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/numero-sport/05-320.webp",
+          "avif": "images/numero-sport/05-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/numero-sport/05-480.webp",
+          "avif": "images/numero-sport/05-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/numero-sport/05-768.webp",
+          "avif": "images/numero-sport/05-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/numero-sport/05-1200.webp",
+          "avif": "images/numero-sport/05-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "alt": "In black and white, Lucas Pinheiro Braathen steps between rocks in a pale jacket and knee-length shorts.",
+      "width": 3277,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/numero-sport/06-320.webp",
+          "avif": "images/numero-sport/06-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/numero-sport/06-480.webp",
+          "avif": "images/numero-sport/06-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/numero-sport/06-768.webp",
+          "avif": "images/numero-sport/06-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/numero-sport/06-1200.webp",
+          "avif": "images/numero-sport/06-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "alt": "Lucas Pinheiro Braathen wears a white stand-collar suit against coarse, pebble-studded rock.",
+      "width": 2143,
+      "height": 2678,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/numero-sport/07-320.webp",
+          "avif": "images/numero-sport/07-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/numero-sport/07-480.webp",
+          "avif": "images/numero-sport/07-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/numero-sport/07-768.webp",
+          "avif": "images/numero-sport/07-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/numero-sport/07-1200.webp",
+          "avif": "images/numero-sport/07-1200.avif"
+        }
+      ]
+    }
+  ],
+  "ethel": [
+    {
+      "id": "01",
+      "alt": "Ethel stretches a wide, illustrated blue-grey sleeve across a red velvet seat.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/ethel/01-320.webp",
+          "avif": "images/ethel/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/ethel/01-480.webp",
+          "avif": "images/ethel/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/ethel/01-768.webp",
+          "avif": "images/ethel/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/ethel/01-1200.webp",
+          "avif": "images/ethel/01-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "Ethel casts a shadow on a stone-coloured wall in a long printed robe, black waist belt and feathered hem.",
+      "width": 646,
+      "height": 1132,
+      "widths": [
+        320,
+        480,
+        646
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 561,
+          "webp": "images/ethel/02-320.webp",
+          "avif": "images/ethel/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 841,
+          "webp": "images/ethel/02-480.webp",
+          "avif": "images/ethel/02-480.avif"
+        },
+        {
+          "width": 646,
+          "height": 1132,
+          "webp": "images/ethel/02-646.webp",
+          "avif": "images/ethel/02-646.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "Ethel looks up at the camera, her hand resting on a printed sleeve against the red upholstery.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/ethel/03-320.webp",
+          "avif": "images/ethel/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/ethel/03-480.webp",
+          "avif": "images/ethel/03-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/ethel/03-768.webp",
+          "avif": "images/ethel/03-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/ethel/03-1200.webp",
+          "avif": "images/ethel/03-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "Seen from above, Ethel turns in profile with wet-look curls and black feathers draped over her shoulder.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/ethel/04-320.webp",
+          "avif": "images/ethel/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/ethel/04-480.webp",
+          "avif": "images/ethel/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/ethel/04-768.webp",
+          "avif": "images/ethel/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/ethel/04-1200.webp",
+          "avif": "images/ethel/04-1200.avif"
+        }
+      ]
+    }
+  ],
+  "aquele-mormaco": [
+    {
+      "id": "01",
+      "alt": "A model in a spotted asymmetric top crouches beside a Dalmatian on black-and-white mosaic paving.",
+      "width": 1440,
+      "height": 1913,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 425,
+          "webp": "images/aquele-mormaco/01-320.webp",
+          "avif": "images/aquele-mormaco/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 638,
+          "webp": "images/aquele-mormaco/01-480.webp",
+          "avif": "images/aquele-mormaco/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1020,
+          "webp": "images/aquele-mormaco/01-768.webp",
+          "avif": "images/aquele-mormaco/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1594,
+          "webp": "images/aquele-mormaco/01-1200.webp",
+          "avif": "images/aquele-mormaco/01-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "A hand pulls at the edge of red polka-dot swimwear in a sideways close-up.",
+      "width": 1440,
+      "height": 1913,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 425,
+          "webp": "images/aquele-mormaco/02-320.webp",
+          "avif": "images/aquele-mormaco/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 638,
+          "webp": "images/aquele-mormaco/02-480.webp",
+          "avif": "images/aquele-mormaco/02-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1020,
+          "webp": "images/aquele-mormaco/02-768.webp",
+          "avif": "images/aquele-mormaco/02-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1594,
+          "webp": "images/aquele-mormaco/02-1200.webp",
+          "avif": "images/aquele-mormaco/02-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "Wide black bangles circle a model’s wrist beside a triangle bikini and a loosely knitted cover-up, in black and white.",
+      "width": 1440,
+      "height": 1913,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 425,
+          "webp": "images/aquele-mormaco/03-320.webp",
+          "avif": "images/aquele-mormaco/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 638,
+          "webp": "images/aquele-mormaco/03-480.webp",
+          "avif": "images/aquele-mormaco/03-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1020,
+          "webp": "images/aquele-mormaco/03-768.webp",
+          "avif": "images/aquele-mormaco/03-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1594,
+          "webp": "images/aquele-mormaco/03-1200.webp",
+          "avif": "images/aquele-mormaco/03-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "A red pump and pale patterned leggings extend through the open door of a yellow car.",
+      "width": 1440,
+      "height": 1913,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 425,
+          "webp": "images/aquele-mormaco/04-320.webp",
+          "avif": "images/aquele-mormaco/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 638,
+          "webp": "images/aquele-mormaco/04-480.webp",
+          "avif": "images/aquele-mormaco/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1020,
+          "webp": "images/aquele-mormaco/04-768.webp",
+          "avif": "images/aquele-mormaco/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1594,
+          "webp": "images/aquele-mormaco/04-1200.webp",
+          "avif": "images/aquele-mormaco/04-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "alt": "At a bar, a model in a black halter and zebra-striped look holds a cocktail glass beneath pale feathers.",
+      "width": 1440,
+      "height": 1913,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 425,
+          "webp": "images/aquele-mormaco/05-320.webp",
+          "avif": "images/aquele-mormaco/05-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 638,
+          "webp": "images/aquele-mormaco/05-480.webp",
+          "avif": "images/aquele-mormaco/05-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1020,
+          "webp": "images/aquele-mormaco/05-768.webp",
+          "avif": "images/aquele-mormaco/05-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1594,
+          "webp": "images/aquele-mormaco/05-1200.webp",
+          "avif": "images/aquele-mormaco/05-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "alt": "A sideways black-and-white portrait shows a model in mirrored sunglasses with a hand resting against her face.",
+      "width": 1414,
+      "height": 1878,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 425,
+          "webp": "images/aquele-mormaco/06-320.webp",
+          "avif": "images/aquele-mormaco/06-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 638,
+          "webp": "images/aquele-mormaco/06-480.webp",
+          "avif": "images/aquele-mormaco/06-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1020,
+          "webp": "images/aquele-mormaco/06-768.webp",
+          "avif": "images/aquele-mormaco/06-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1594,
+          "webp": "images/aquele-mormaco/06-1200.webp",
+          "avif": "images/aquele-mormaco/06-1200.avif"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "alt": "Under a line of palm trees, a model in polka dots rests a hand on a reclining Dalmatian.",
+      "width": 1440,
+      "height": 1913,
+      "widths": [
+        320,
+        480,
+        768,
+        1200
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 425,
+          "webp": "images/aquele-mormaco/07-320.webp",
+          "avif": "images/aquele-mormaco/07-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 638,
+          "webp": "images/aquele-mormaco/07-480.webp",
+          "avif": "images/aquele-mormaco/07-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1020,
+          "webp": "images/aquele-mormaco/07-768.webp",
+          "avif": "images/aquele-mormaco/07-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1594,
+          "webp": "images/aquele-mormaco/07-1200.webp",
+          "avif": "images/aquele-mormaco/07-1200.avif"
         }
       ]
     }

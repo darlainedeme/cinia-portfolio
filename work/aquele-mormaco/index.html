@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <title>Aquele Mormaço — Cinìa Pietrocola</title>
+  <meta name="description" content="A polka-dot top meets a Dalmatian on Rio’s mosaic pavement, then the pattern returns in red swimwear.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aquele Mormaço — Cinìa Pietrocola">
+  <meta property="og:description" content="A polka-dot top meets a Dalmatian on Rio’s mosaic pavement, then the pattern returns in red swimwear.">
+  <link rel="icon" type="image/png" href="../../favicon.png">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2">
+  <link rel="stylesheet" href="/src/site.css">
+
+<link rel="expect" href="#credits" blocking="render"><script>addEventListener('pagereveal',function arriveAtPrint(event) {
+  if (!/^#(?:photo-\d+|film)$/.test(location.hash) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let selected;
+  try {
+    selected = JSON.parse(sessionStorage.getItem('cp-open-print'));
+    sessionStorage.removeItem('cp-open-print');
+  } catch { return; }
+  if (selected?.href !== location.href || Date.now()-selected.time > 20000) return;
+  const target = document.getElementById(location.hash.slice(1));
+  const media = target?.querySelector('.expand-photo,video');
+  if (!media) return;
+  const source = new URL(selected.src,location.href);
+  if (source.origin !== location.origin) return;
+  if (media.tagName === 'VIDEO') media.poster = media.dataset.poster;
+  else {
+    const image = media.querySelector('img');
+    image.loading = 'eager'; image.fetchPriority = 'high';
+    media.style.background = 'center / cover no-repeat url("' + source.href + '")';
+    const clear = () => { media.style.background = ''; };
+    if (image.complete && image.naturalWidth) clear(); else image.addEventListener('load',clear,{once:true});
+  }
+  target.scrollIntoView({block:'center',behavior:'instant'});
+  if (event.viewTransition) {
+    media.style.viewTransitionName = 'archive-print';
+    const root = document.documentElement;
+    const start = selected.box, end = media.getBoundingClientRect();
+    if (start && end.width && end.height) {
+      const from = 'translate3d('+start.x+'px,'+start.y+'px,0) scale('+start.w/end.width+','+start.h/end.height+')';
+      const to = 'translate3d('+end.x+'px,'+end.y+'px,0)';
+      root.style.setProperty('--print-from',from); root.style.setProperty('--print-to',to);
+      root.classList.add('print-arrival');
+    }
+    event.viewTransition.finished.finally(() => {
+      media.style.viewTransitionName = ''; root.classList.remove('print-arrival');
+      root.style.removeProperty('--print-from'); root.style.removeProperty('--print-to');
+    });
+  }
+});</script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body data-page="project">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap mast">
+      <a class="monogram" href="../../" aria-label="cp. — Cinìa Pietrocola, home">cp<span>.</span></a>
+      <nav aria-label="Main" class="desktop-nav"><a href="../../#work">Selected work</a><a href="../../work/">Index</a><a href="../../#about">About</a><a href="../../#services">Services</a><a href="../../#contact">Contact</a></nav>
+      <a class="enquire-link" data-page-link href="../../work-with-me/">Work with me</a>
+      <details class="mobile-menu">
+        <summary><span class="menu-closed">Menu</span><span class="menu-open">Close</span></summary>
+        <nav aria-label="Mobile"><a href="../../#work">Selected work</a><a href="../../work/">Index</a><a href="../../#about">About</a><a href="../../#services">Services</a><a href="../../#contact">Contact</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><article class="project">
+    <div class="wrap project-intro">
+      <div class="project-copy">
+        <a class="breadcrumb" href="../../#work">Selected work</a>
+        <p class="eyebrow">BELA for Mormaço <span>/</span> 2026</p>
+        <h1>Aquele Mormaço</h1>
+        <p class="project-description">A polka-dot top meets a Dalmatian on Rio’s mosaic pavement, then the pattern returns in red swimwear.</p>
+        <p class="byline"><span>Styling</span>Cinìa Pietrocola &amp; Gabriel Menezes</p>
+        <a class="text-link credits-link" href="#credits">Full credits</a>
+      </div>
+      <figure id="photo-01" tabindex="-1" class="project-opener " style="--image-ratio:0.7527443805541035">
+        <a href="../../images/aquele-mormaco/01-1200.webp" class="expand-photo" data-enlarge data-cursor="Enlarge" aria-label="Enlarge photograph. A model in a spotted asymmetric top crouches beside a Dalmatian on black-and-white mosaic paving.">
+    <picture>
+    <source type="image/avif" srcset="../../images/aquele-mormaco/01-320.avif 320w, ../../images/aquele-mormaco/01-480.avif 480w, ../../images/aquele-mormaco/01-768.avif 768w, ../../images/aquele-mormaco/01-1200.avif 1200w" sizes="(min-width: 1600px) 840px, (min-width: 800px) 52vw, 93vw" width="1440" height="1913">
+    <img src="../../images/aquele-mormaco/01-768.webp" srcset="../../images/aquele-mormaco/01-320.webp 320w, ../../images/aquele-mormaco/01-480.webp 480w, ../../images/aquele-mormaco/01-768.webp 768w, ../../images/aquele-mormaco/01-1200.webp 1200w" sizes="(min-width: 1600px) 840px, (min-width: 800px) 52vw, 93vw"
+      width="1440" height="1913" alt="A model in a spotted asymmetric top crouches beside a Dalmatian on black-and-white mosaic paving."
+      decoding="async" loading="eager" fetchpriority="high">
+  </picture>
+  </a>
+      </figure>
+    </div>
+    <div class="wrap project-gallery"><figure id="photo-02" tabindex="-1" class="plate portrait align-left" style="--native:1440px;--image-ratio:0.7527443805541035" data-reveal>
+      <a href="../../images/aquele-mormaco/02-1200.webp" class="expand-photo" data-enlarge data-cursor="Enlarge" aria-label="Enlarge photograph. A hand pulls at the edge of red polka-dot swimwear in a sideways close-up.">
+    <picture>
+    <source type="image/avif" srcset="../../images/aquele-mormaco/02-320.avif 320w, ../../images/aquele-mormaco/02-480.avif 480w, ../../images/aquele-mormaco/02-768.avif 768w, ../../images/aquele-mormaco/02-1200.avif 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw" width="1440" height="1913">
+    <img src="../../images/aquele-mormaco/02-768.webp" srcset="../../images/aquele-mormaco/02-320.webp 320w, ../../images/aquele-mormaco/02-480.webp 480w, ../../images/aquele-mormaco/02-768.webp 768w, ../../images/aquele-mormaco/02-1200.webp 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw"
+      width="1440" height="1913" alt="A hand pulls at the edge of red polka-dot swimwear in a sideways close-up."
+      decoding="async" loading="lazy">
+  </picture>
+  </a>
+    </figure><figure id="photo-03" tabindex="-1" class="plate portrait align-right" style="--native:1440px;--image-ratio:0.7527443805541035" data-reveal>
+      <a href="../../images/aquele-mormaco/03-1200.webp" class="expand-photo" data-enlarge data-cursor="Enlarge" aria-label="Enlarge photograph. Wide black bangles circle a model’s wrist beside a triangle bikini and a loosely knitted cover-up, in black and white.">
+    <picture>
+    <source type="image/avif" srcset="../../images/aquele-mormaco/03-320.avif 320w, ../../images/aquele-mormaco/03-480.avif 480w, ../../images/aquele-mormaco/03-768.avif 768w, ../../images/aquele-mormaco/03-1200.avif 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw" width="1440" height="1913">
+    <img src="../../images/aquele-mormaco/03-768.webp" srcset="../../images/aquele-mormaco/03-320.webp 320w, ../../images/aquele-mormaco/03-480.webp 480w, ../../images/aquele-mormaco/03-768.webp 768w, ../../images/aquele-mormaco/03-1200.webp 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw"
+      width="1440" height="1913" alt="Wide black bangles circle a model’s wrist beside a triangle bikini and a loosely knitted cover-up, in black and white."
+      decoding="async" loading="lazy">
+  </picture>
+  </a>
+    </figure><figure id="photo-04" tabindex="-1" class="plate portrait align-center" style="--native:1440px;--image-ratio:0.7527443805541035" data-reveal>
+      <a href="../../images/aquele-mormaco/04-1200.webp" class="expand-photo" data-enlarge data-cursor="Enlarge" aria-label="Enlarge photograph. A red pump and pale patterned leggings extend through the open door of a yellow car.">
+    <picture>
+    <source type="image/avif" srcset="../../images/aquele-mormaco/04-320.avif 320w, ../../images/aquele-mormaco/04-480.avif 480w, ../../images/aquele-mormaco/04-768.avif 768w, ../../images/aquele-mormaco/04-1200.avif 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw" width="1440" height="1913">
+    <img src="../../images/aquele-mormaco/04-768.webp" srcset="../../images/aquele-mormaco/04-320.webp 320w, ../../images/aquele-mormaco/04-480.webp 480w, ../../images/aquele-mormaco/04-768.webp 768w, ../../images/aquele-mormaco/04-1200.webp 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw"
+      width="1440" height="1913" alt="A red pump and pale patterned leggings extend through the open door of a yellow car."
+      decoding="async" loading="lazy">
+  </picture>
+  </a>
+    </figure><figure id="photo-05" tabindex="-1" class="plate portrait align-left" style="--native:1440px;--image-ratio:0.7527443805541035" data-reveal>
+      <a href="../../images/aquele-mormaco/05-1200.webp" class="expand-photo" data-enlarge data-cursor="Enlarge" aria-label="Enlarge photograph. At a bar, a model in a black halter and zebra-striped look holds a cocktail glass beneath pale feathers.">
+    <picture>
+    <source type="image/avif" srcset="../../images/aquele-mormaco/05-320.avif 320w, ../../images/aquele-mormaco/05-480.avif 480w, ../../images/aquele-mormaco/05-768.avif 768w, ../../images/aquele-mormaco/05-1200.avif 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw" width="1440" height="1913">
+    <img src="../../images/aquele-mormaco/05-768.webp" srcset="../../images/aquele-mormaco/05-320.webp 320w, ../../images/aquele-mormaco/05-480.webp 480w, ../../images/aquele-mormaco/05-768.webp 768w, ../../images/aquele-mormaco/05-1200.webp 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw"
+      width="1440" height="1913" alt="At a bar, a model in a black halter and zebra-striped look holds a cocktail glass beneath pale feathers."
+      decoding="async" loading="lazy">
+  </picture>
+  </a>
+    </figure><figure id="photo-06" tabindex="-1" class="plate portrait align-left" style="--native:1414px;--image-ratio:0.7529286474973376" data-reveal>
+      <a href="../../images/aquele-mormaco/06-1200.webp" class="expand-photo" data-enlarge data-cursor="Enlarge" aria-label="Enlarge photograph. A sideways black-and-white portrait shows a model in mirrored sunglasses with a hand resting against her face.">
+    <picture>
+    <source type="image/avif" srcset="../../images/aquele-mormaco/06-320.avif 320w, ../../images/aquele-mormaco/06-480.avif 480w, ../../images/aquele-mormaco/06-768.avif 768w, ../../images/aquele-mormaco/06-1200.avif 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw" width="1414" height="1878">
+    <img src="../../images/aquele-mormaco/06-768.webp" srcset="../../images/aquele-mormaco/06-320.webp 320w, ../../images/aquele-mormaco/06-480.webp 480w, ../../images/aquele-mormaco/06-768.webp 768w, ../../images/aquele-mormaco/06-1200.webp 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw"
+      width="1414" height="1878" alt="A sideways black-and-white portrait shows a model in mirrored sunglasses with a hand resting against her face."
+      decoding="async" loading="lazy">
+  </picture>
+  </a>
+    </figure><figure id="photo-07" tabindex="-1" class="plate portrait align-right" style="--native:1440px;--image-ratio:0.7527443805541035" data-reveal>
+      <a href="../../images/aquele-mormaco/07-1200.webp" class="expand-photo" data-enlarge data-cursor="Enlarge" aria-label="Enlarge photograph. Under a line of palm trees, a model in polka dots rests a hand on a reclining Dalmatian.">
+    <picture>
+    <source type="image/avif" srcset="../../images/aquele-mormaco/07-320.avif 320w, ../../images/aquele-mormaco/07-480.avif 480w, ../../images/aquele-mormaco/07-768.avif 768w, ../../images/aquele-mormaco/07-1200.avif 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw" width="1440" height="1913">
+    <img src="../../images/aquele-mormaco/07-768.webp" srcset="../../images/aquele-mormaco/07-320.webp 320w, ../../images/aquele-mormaco/07-480.webp 480w, ../../images/aquele-mormaco/07-768.webp 768w, ../../images/aquele-mormaco/07-1200.webp 1200w" sizes="(min-width: 1000px) 56vw, (min-width: 650px) 70vw, 90vw"
+      width="1440" height="1913" alt="Under a line of palm trees, a model in polka dots rests a hand on a reclining Dalmatian."
+      decoding="async" loading="lazy">
+  </picture>
+  </a>
+    </figure></div>
+    <section class="wrap credits-section" id="credits" aria-labelledby="credits-title">
+      <details><summary><h2 id="credits-title">Full <i>credits</i></h2><span class="disclosure" aria-hidden="true"></span></summary>
+        <dl class="credit-list"><div><dt>Styling</dt><dd>Cinìa Pietrocola &amp; Gabriel Menezes</dd></div><div><dt>Project</dt><dd>MORMAÇO (@aquele.mormaco)</dd></div><div><dt>Creative direction</dt><dd>Barbara Brasil, BELA (@belacarfer)</dd></div><div><dt>Photography</dt><dd>Barbara Brasil</dd></div><div><dt>Model</dt><dd>BELA (@belacarfer)</dd></div><div><dt>Hair and makeup</dt><dd>Carla Abrams</dd></div><div><dt>Production</dt><dd>Matheus Viana</dd></div><div><dt>Production assistants</dt><dd>Eduarda Schwerdt, @ju_saless</dd></div></dl>
+      </details>
+    </section>
+  </article>
+  <div class="wrap next-project"><p class="eyebrow">Next project</p><a href="../../work/marina-sena/" data-page-link>Marina Sena</a><span>Cult Gaia</span></div></main>
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-inner">
+      <div class="footer-contact"><p class="eyebrow">Contact</p><a class="footer-title" href="../../work-with-me/" data-page-link>Work <i>with me.</i></a></div>
+      <div class="contact-links"><a href="mailto:mariacristinapietrocola@gmail.com">mariacristinapietrocola@gmail.com</a><a href="https://www.instagram.com/ciniapietrocola/">Instagram <span>@ciniapietrocola</span></a></div>
+    </div>
+    <div class="wrap colophon"><span>Cinìa Pietrocola</span><span>Rio de Janeiro / São Paulo</span><a href="#top">Back to top</a></div>
+  </footer>
+<dialog class="lightbox" aria-label="Photograph viewer">
+    <div class="lightbox-bar"><span data-lightbox-count aria-live="polite"></span><button type="button" data-close>Close</button></div>
+    <div class="lightbox-image"><img alt=""></div>
+    <div class="lightbox-nav"><button type="button" data-prev>Previous</button><button type="button" data-next>Next</button></div>
+  </dialog>
+</body></html>

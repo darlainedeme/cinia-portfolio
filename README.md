@@ -1,10 +1,10 @@
 # Cinìa Pietrocola
 
-A fashion styling portfolio with seven project pages and a separate **Work with me** enquiry page. It runs as a static Vite site on GitHub Pages.
+A portfolio for Italian-Brazilian fashion stylist Cinìa Pietrocola. The homepage presents ten project chapters with three photographs each. An off-white cover pairs the name with five photographs drawn from the chapters. The full galleries contain 64 photographs and three short films. It runs as a static Vite site on GitHub Pages.
 
 ## First look
 
-For the local delivery ZIP, extract it before opening any files. The private approval sheet opens directly in a browser at `editorial/contact-sheet.html`. It shows every selected photograph in sequence and the GQ film poster. The same folder contains the style brief, three art directions, source ledgers, self-review and launch details.
+For the local delivery ZIP, extract it before opening any files. The private approval sheet opens directly in a browser at `editorial/contact-sheet.html`. It shows every gallery photograph and film by project. The filters show the 30 chapter photographs (**Homepage selection**), the five cover images (**Opening rotation**), and the additions to the original gallery edit (**Additions only**). The same folder contains the style brief, three art directions, source ledgers, self-review and launch details.
 
 ## Run locally
 
@@ -63,11 +63,14 @@ For the local delivery ZIP, extract it before opening any files. The private app
 | Image order, alt text, original dimensions and responsive variants | `src/data/images.json` |
 | Cinìa’s About portrait and its alt text | `public/images/about/` and `src/data/site.js` |
 | WebP and AVIF photographs | `public/images/` |
-| Muted GQ excerpt and poster | `public/film/` |
-| Home and project page layouts | `scripts/render-pages.mjs` |
+| Three muted film excerpts and posters | `public/film/` and `src/data/films.js` |
+| Chapter selections, spread layouts and five opening photographs | `src/data/edit.js` |
+| Nine-frame intro strip | `public/cover/` |
+| Small inline photographic previews | `src/data/feed-hints.json` |
+| Home, standalone Index and project page layouts | `scripts/home.mjs` and `scripts/render-pages.mjs` |
 | Navigation, footer and shared markup | `scripts/layout.mjs` |
 | Enquiry form, attachment previews and thank-you state | `scripts/enquiry.mjs` and `src/enquiry.js` |
-| Typography, layout and responsive rules | `src/site.css` |
+| Typography, layout and responsive rules | `src/site.css` and `src/home.css` |
 
 The generator writes the HTML at startup and on each build. After changing page templates or project data, restart the development server or run `npm run build`. Edit the templates for lasting copy and layout changes.
 
@@ -75,4 +78,6 @@ The generator writes the HTML at startup and on each build. After changing page 
 
 The form keeps entered details and references in the current page. Images and the first page of a PDF are previewed locally. Submission opens a thank-you state. **Open email draft** passes the entered text to the visitor’s email app. The visitor attaches their files there and chooses whether to send.
 
-The desktop index responds to scrolling, pointer hover and keyboard focus. Project photographs open in a keyboard-operated viewer. Visitors can pause the GQ excerpt. Reduced-motion preferences keep the images still, preserve native scrolling and give the visitor the film’s play control.
+The homepage follows the projects in descending Instagram post date. Each chapter uses three photographs from one project, its publication or client and year, and a link labelled with the full gallery’s still-image count. Each selected photograph opens its own gallery frame. The separate **Index** in the navigation lives at `/work/` under the site base and supports hover and keyboard previews.
+
+The opening flipbook plays once per tab session and can be skipped. The five cover photographs crossfade slowly while in view and have a pause control. On desktop the title and spread use 3.5% side margins up to a 1,900-pixel content width. Photographs load on approach. Each title rises into place, followed by the images’ upward wipes. Lenis and GSAP ScrollTrigger drive gentle movement inside the desktop frames. Phones use native scrolling and stack the photographs beneath a sticky project heading. Clicking a photograph opens its matching gallery frame. The three films play on their individual project pages and include manual pause controls. With reduced motion enabled, the cover holds still, the photographs appear directly and visitors can play each film on demand.

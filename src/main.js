@@ -1,5 +1,7 @@
+import { setupFrameLinks } from './frame-links.js';
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+const motionDesktop = window.matchMedia('(min-width: 800px) and (hover: hover) and (pointer: fine)');
 
 function mobileNavigation() {
   const menu = document.querySelector('.mobile-menu');
@@ -40,12 +42,12 @@ function workIndex() {
     const img = new Image();
     const sizes = '(min-width: 800px) 36vw, 84vw';
     const files = item.photo.files.filter(file => file.width <= 1200);
-    const set = key => files.map(file => file[key] + ' ' + file.width + 'w').join(', ');
+    const set = key => files.map(file => area.dataset.imageRoot + file[key] + ' ' + file.width + 'w').join(', ');
     avif.type = 'image/avif'; avif.sizes = sizes; avif.srcset = set('avif');
     img.alt = item.photo.alt; img.width = item.photo.width; img.height = item.photo.height;
     img.sizes = sizes; img.decoding = 'async';
     picture.append(avif, img); plate.append(picture);
-    img.srcset = set('webp'); img.src = files.at(-1).webp;
+    img.srcset = set('webp'); img.src = area.dataset.imageRoot + files.at(-1).webp;
     try { await img.decode(); } catch { if (!img.naturalWidth) { if (ticket === request) pending = shown; return; } }
     if (ticket !== request) return;
 
@@ -114,11 +116,9 @@ function projectCredits() {
   openHash();
 }
 
-function projectFilm() {
-  const figure = document.querySelector('[data-film]');
-  if (!figure) return;
+function setupFilm(figure) {
   const video = figure.querySelector('video');
-  const button = figure.querySelector('button');
+  const button = figure.querySelector('.film-control');
   let visible = false;
   let wantsPlayback = !reduceMotion.matches && !navigator.connection?.saveData;
   let loaded = false;
@@ -146,8 +146,13 @@ function projectFilm() {
   }, { rootMargin: '300px' });
   poster.observe(video);
   button.addEventListener('click', () => { wantsPlayback = video.paused; sync(); });
-  video.addEventListener('play', () => { if (!visible || document.hidden) video.pause(); else button.textContent = 'Pause film'; });
-  video.addEventListener('pause', () => { button.textContent = 'Play film'; });
+  function buttonState(playing) {
+    const label = playing ? 'Pause film' : 'Play film';
+    button.textContent = label; button.setAttribute('aria-label',label);
+    button.toggleAttribute('data-playing',playing);
+  }
+  video.addEventListener('play', () => { if (!visible || document.hidden) video.pause(); else buttonState(true); });
+  video.addEventListener('pause', () => buttonState(false));
   document.addEventListener('visibilitychange', sync);
   reduceMotion.addEventListener('change', () => {
     wantsPlayback = !reduceMotion.matches && !navigator.connection?.saveData; sync();
@@ -193,10 +198,12 @@ function pageTransitions() {
 }
 
 mobileNavigation();
-const index = workIndex();
+workIndex();
+setupFrameLinks();
+if (document.querySelector('.work-chapters')) import('./feed.js').then(module => module.setupChapters());
 viewer();
 projectCredits();
-projectFilm();
+document.querySelectorAll('[data-film]').forEach(setupFilm);
 pageTransitions();
 if (finePointer.matches) imageCursor();
 if (document.querySelector('#enquiry-form')) import('./enquiry.js').then(module => module.setupEnquiry());
@@ -208,7 +215,7 @@ async function configureMotion() {
   motionCleanup?.(); motionCleanup = undefined;
   if (reduceMotion.matches) return;
   const { startMotion } = await import('./motion.js');
-  if (version === motionVersion && !reduceMotion.matches) motionCleanup = startMotion(index);
+  if (version === motionVersion && !reduceMotion.matches) motionCleanup = startMotion();
 }
 // Touch scrolling stays native. Load the reveal engine when a touch reader first
 // moves into the story; nothing above the fold depends on the motion library.
@@ -219,9 +226,13 @@ function requestMotion() {
   configureMotion();
 }
 reduceMotion.addEventListener('change', () => { if (motionRequested) configureMotion(); });
-if (finePointer.matches) {
+motionDesktop.addEventListener('change', () => {
+  if (motionRequested) configureMotion();
+  else if (motionDesktop.matches) requestMotion();
+});
+if (motionDesktop.matches) {
   if ('requestIdleCallback' in window) window.requestIdleCallback(requestMotion, { timeout: 1200 });
   else window.setTimeout(requestMotion, 80);
-} else if (document.body.dataset.page !== 'enquiry') {
+} else if (['home','project'].includes(document.body.dataset.page)) {
   window.addEventListener('scroll', requestMotion, { once: true, passive: true });
 }

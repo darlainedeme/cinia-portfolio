@@ -92,5 +92,39 @@
     ["Photography", "@ju_saless"],
     ["Makeup", "Maluzi"],
     ["Models", "Tainá Mesmo, Caio Brito, Maluzi, Alessandra Lima, Gabriel Albuquerque, Cinìa Pietrocola"]
+  ],
+  "numero-sport": [
+    ["Styling", "Cinìa Pietrocola & Gabriel Menezes"],
+    ["Publication", "Numéro Netherlands"],
+    ["Featuring", "Lucas Pinheiro Braathen"],
+    ["Photography and creative direction", "Thaïs Vandanezi"],
+    ["Film direction", "Thaïs Vandanezi, Guilherme Echeverria"],
+    ["Film editing", "Guilherme Echeverria"],
+    ["Hair and makeup", "Carla Abrams"],
+    ["Text", "Pedro Cavalcanti"],
+    ["Original soundtrack", "Marcelo de Lamare"],
+    ["Retouching", "Romulo Koerich"],
+    ["Press and production", "Gabriel Heinemann"],
+    ["Editor", "@timiletonja"],
+    ["Interview", "@iamleandrodasilva, @timiletonja"],
+    ["Cover design", "@arthurroeloffzen"],
+    ["Label featured in film", "Moncler"]
+  ],
+  "ethel": [
+    ["Styling", "Cinìa Pietrocola & Gabriel Menezes"],
+    ["Featuring", "Ethel"],
+    ["Event", "Baile da Sephora · Sephora Brasil"],
+    ["Photography", "@lucasafffonso"],
+    ["Makeup", "@nathaly.jpg"]
+  ],
+  "aquele-mormaco": [
+    ["Styling", "Cinìa Pietrocola & Gabriel Menezes"],
+    ["Project", "MORMAÇO (@aquele.mormaco)"],
+    ["Creative direction", "Barbara Brasil, BELA (@belacarfer)"],
+    ["Photography", "Barbara Brasil"],
+    ["Model", "BELA (@belacarfer)"],
+    ["Hair and makeup", "Carla Abrams"],
+    ["Production", "Matheus Viana"],
+    ["Production assistants", "Eduarda Schwerdt, @ju_saless"]
   ]
 }
