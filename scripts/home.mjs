@@ -1,48 +1,9 @@
 import { aboutPortrait, site } from '../src/data/site.js';
-import { chapters, openingFrames } from '../src/data/edit.js';
+import { chapters } from '../src/data/edit.js';
 import { escapeHtml as esc, layout, picture } from './layout.mjs';
 
 const homeUrl = slug => './work/' + slug + '/';
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c');
-
-function cover(projects, images) {
-  const sizes = '(max-width: 899px) min(calc(100vw - 2.3rem), 28rem), min(44vw, calc(80vh - 4.6rem), 55rem)';
-  const selections = openingFrames.map(({ key, alt }) => {
-    const [slug, id] = key.split('/');
-    const project = projects.find(p => p.slug === slug);
-    const original = images[slug]?.find(frame => frame.id === id);
-    if (!project || !original) throw new Error('Missing opening photograph ' + key);
-    const poster = original.files.find(file => file.width >= 768) || original.files.at(-1);
-    const path = './cover/cutouts/' + slug + '-' + id;
-    return {
-      href: homeUrl(slug) + '#photo-' + id, title: project.title, alt,
-      webp: path + '-480.webp', webpSet: path + '-480.webp 480w, ' + path + '-960.webp 960w',
-      original: './' + poster.webp,
-    };
-  });
-  const first = selections[0];
-  return `<section class="opening" aria-labelledby="home-title">
-    <div class="opening-copy">
-      <h1 id="home-title"><span>Cinìa</span> <i>Pietrocola</i></h1>
-      <div class="opening-meta"><p class="opening-role">Fashion stylist</p>
-        <p class="opening-location">Rio de Janeiro <span>/</span> São Paulo</p></div>
-    </div>
-    <div class="opening-edition">
-      <div class="opening-plane">
-        <a class="cover-link" href="${first.href}" data-transition-poster="${first.original}" data-frame-link data-cursor="View" aria-label="View ${esc(first.title)}">
-          <span class="opening-mount" id="opening-photographs" data-transition-image>
-            <picture class="cover-print is-current"><img src="${first.webp}" srcset="${first.webpSet}" sizes="${sizes}" width="960" height="1200" alt="${esc(first.alt)}" fetchpriority="high" decoding="async"></picture>
-          </span>
-        </a>
-        <button class="opening-control" type="button" aria-controls="opening-photographs" aria-label="Pause opening photographs" title="Pause opening photographs" hidden><span aria-hidden="true"></span></button>
-        <div class="intro-reel" hidden data-atlas="./cover/figure-sequence.webp" style="--intro-frames:${selections.length}" aria-label="Portfolio introduction">
-          <span class="intro-window" aria-hidden="true"></span><button type="button" class="intro-skip">Skip intro</button>
-        </div>
-      </div>
-    </div>
-    <script id="opening-frames" type="application/json">${json(selections)}</script>
-  </section>`;
-}
 
 function chapterStamp(project, spec, frame, index, hints) {
   const key = project.slug + '/' + frame.id;
@@ -102,7 +63,8 @@ export function indexPage(projects, images) {
 }
 
 export function homePage(projects, images, hints) {
-  const content = cover(projects, images) + `<section id="work" class="work-chapters" aria-label="Selected work">${projects.map(project => chapter(project,images,hints)).join('')}</section>
+  const content = `<header class="opening"><h1 id="home-title">Cinìa <i>Pietrocola</i></h1></header>
+  <section id="work" class="work-chapters" aria-label="Selected work">${projects.map(project => chapter(project,images,hints)).join('')}</section>
   <section class="about-section" id="about" aria-labelledby="about-title"><div class="wrap about-grid">
     <div class="about-photo"><figure>${picture(aboutPortrait, './', '(min-width: 800px) 208px, 36vw')}<figcaption>${esc(site.name)}</figcaption></figure></div>
     <div class="about-copy"><h2 id="about-title">About <i>Cinìa</i></h2>

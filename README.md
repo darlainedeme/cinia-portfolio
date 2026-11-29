@@ -1,10 +1,10 @@
 # Cinìa Pietrocola
 
-A portfolio for Italian-Brazilian fashion stylist Cinìa Pietrocola. The homepage presents ten project chapters with three photographs each. The off-white opening pairs a two-line wordmark with five transparent figures drawn from the full project galleries. The full galleries contain 64 photographs and three short films. It runs as a static Vite site on GitHub Pages.
+A portfolio for Italian-Brazilian fashion stylist Cinìa Pietrocola. The homepage presents ten project chapters with three photographs each. The opening is Cinìa’s name set on a single line of type against off-white. The full galleries contain 64 photographs and three short films. It runs as a static Vite site on GitHub Pages.
 
 ## First look
 
-For the local delivery ZIP, extract it before opening any files. The private approval sheet opens directly in a browser at `editorial/contact-sheet.html`. It shows every gallery photograph and film by project. The filters show the 30 chapter photographs (**Chapter photographs**), the five source photographs for the hero (**Opening cutouts**), and the additions to the original gallery edit (**Additions only**). Open `editorial/hero-cutouts.jpg` for the five finished silhouettes in playback order. The same folder contains the style brief, three art directions, source ledgers, self-review and launch details.
+For the local delivery ZIP, extract it before opening any files. The private approval sheet opens directly in a browser at `editorial/contact-sheet.html`. It shows every gallery photograph and film by project. The filters show the 30 chapter photographs and the additions to the original gallery edit. The same folder contains the style brief, three art directions, source ledgers, self-review and launch details.
 
 ## Run locally
 
@@ -64,15 +64,12 @@ For the local delivery ZIP, extract it before opening any files. The private app
 | Cinìa’s About portrait and its alt text | `public/images/about/` and `src/data/site.js` |
 | WebP and AVIF photographs | `public/images/` |
 | Three muted film excerpts and posters | `public/film/` and `src/data/films.js` |
-| Chapter selections, spread layouts and links from the five cutouts to their gallery photographs | `src/data/edit.js` |
-| Transparent 480- and 960-pixel hero WebPs and the five-frame intro strip | `public/cover/cutouts/` and `public/cover/figure-sequence.webp` |
+| Chapter selections and spread layouts | `src/data/edit.js` |
 | Small inline photographic previews | `src/data/feed-hints.json` |
 | Home, standalone Index and project page layouts | `scripts/home.mjs` and `scripts/render-pages.mjs` |
 | Navigation, footer and shared markup | `scripts/layout.mjs` |
 | Enquiry form, attachment previews and thank-you state | `scripts/enquiry.mjs` and `src/enquiry.js` |
 | Typography, layout and responsive rules | `src/site.css` and `src/home.css` |
-
-To change an opening look, use its gallery slug and frame number in `openingFrames`. Export the matching transparent WebPs on 480 × 600 and 960 × 1200 canvases, with the silhouette on the same baseline as the other frames. For the intro strip, place the 480 × 600 frames side by side in playback order, starting with the second look and ending with the first.
 
 The generator writes the HTML at startup and on each build. After changing page templates or project data, restart the development server or run `npm run build`. Edit the templates for lasting copy and layout changes.
 
@@ -82,4 +79,4 @@ The form keeps entered details and references in the current page. Images and th
 
 The homepage follows the projects in descending Instagram post date. Each chapter uses three photographs from one project, its publication or client and year, and a link labelled with the full gallery’s still-image count. Each selected photograph opens its own gallery frame. The separate **Index** in the navigation lives at `/work/` under the site base and supports hover and keyboard previews.
 
-The opening flipbook plays once per tab session and can be skipped. The name and cities sit to the left of the figures on desktop and above them on phones. Five transparent cutouts share a baseline on the page. Each holds for 5.4 seconds, with a 640-millisecond dissolve and a keyboard-accessible pause button in the lower-right corner. Each figure opens its full original photograph in the gallery. The figures were isolated locally with rembg and IS-Net General Use. The project chapters use 3.5% side margins up to a 1,900-pixel content width. Photographs load on approach. Each title rises into place, followed by the images’ upward wipes. Lenis and GSAP ScrollTrigger drive gentle movement inside the desktop frames. Phones use native scrolling and stack the photographs beneath a sticky project heading. Clicking a photograph opens its matching gallery frame. The three films play on their individual project pages and include manual pause controls. With reduced motion enabled, the cover holds still, the photographs appear directly and visitors can play each film on demand.
+The project chapters use 3.5% side margins up to a 1,900-pixel content width. Photographs load on approach. Each title rises into place, followed by the images’ upward wipes. Lenis and GSAP ScrollTrigger drive gentle movement inside the desktop frames. Phones use native scrolling and stack the photographs beneath a sticky project heading. Clicking a photograph opens its matching gallery frame. The three films play on their individual project pages and include manual pause controls. With reduced motion enabled, photographs appear directly and visitors can play each film on demand.

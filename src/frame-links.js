@@ -10,13 +10,12 @@ export function setupFrameLinks() {
     const link=event.target.closest('a[data-frame-link]');
     if (!link || event.defaultPrevented || event.button!==0 || event.altKey || event.ctrlKey || event.shiftKey || event.metaKey || link.target || reduce.matches) return;
     const media=link.querySelector('[data-transition-image]');
-    const print=media.querySelector('.is-current img, picture img');
+    const print=media.querySelector('picture img');
     const src=print?.currentSrc;
     if (!src || link.origin!==location.origin) return;
     const b=media.getBoundingClientRect();
     const box={x:b.x,y:b.y,w:b.width,h:b.height};
-    const poster = link.dataset.transitionPoster ? new URL(link.dataset.transitionPoster, link.baseURI).href : src;
-    try { sessionStorage.setItem('cp-open-print',JSON.stringify({href:link.href,src:poster,box,time:Date.now()})); } catch { /* The native link is independently usable. */ }
+    try { sessionStorage.setItem('cp-open-print',JSON.stringify({href:link.href,src,box,time:Date.now()})); } catch { /* The native link is independently usable. */ }
     if ('onpageswap' in window) {
       outgoing=media; media.style.viewTransitionName='archive-print';
       return;
