@@ -15,7 +15,8 @@ export function setupFrameLinks() {
     if (!src || link.origin!==location.origin) return;
     const b=media.getBoundingClientRect();
     const box={x:b.x,y:b.y,w:b.width,h:b.height};
-    try { sessionStorage.setItem('cp-open-print',JSON.stringify({href:link.href,src,box,time:Date.now()})); } catch { /* The native link is independently usable. */ }
+    const poster = link.dataset.transitionPoster ? new URL(link.dataset.transitionPoster, link.baseURI).href : src;
+    try { sessionStorage.setItem('cp-open-print',JSON.stringify({href:link.href,src:poster,box,time:Date.now()})); } catch { /* The native link is independently usable. */ }
     if ('onpageswap' in window) {
       outgoing=media; media.style.viewTransitionName='archive-print';
       return;

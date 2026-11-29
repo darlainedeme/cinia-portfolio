@@ -6,31 +6,40 @@ const homeUrl = slug => './work/' + slug + '/';
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c');
 
 function cover(projects, images) {
-  const sizes = '(max-width: 759px) min(83vw, 52svh, 29rem), min(48vw, 45svh, 42rem)';
-  const selections = openingFrames.map(key => {
-    const [slug,id] = key.split('/');
+  const sizes = '(max-width: 899px) min(calc(100vw - 2.3rem), 28rem), min(44vw, calc(80vh - 4.6rem), 55rem)';
+  const selections = openingFrames.map(({ key, alt }) => {
+    const [slug, id] = key.split('/');
     const project = projects.find(p => p.slug === slug);
-    const frame = images[slug].find(f => f.id === id);
-    const files = frame.files;
-    const fallback = files.find(f => f.width >= 768) || files.at(-1);
-    return { href: homeUrl(slug) + '#photo-' + id, title: project.title, alt: frame.alt,
-      width: frame.width, height: frame.height, webp: './' + fallback.webp,
-      webpSet: files.map(f => './'+f.webp+' '+f.width+'w').join(', '),
-      avifSet: files.map(f => './'+f.avif+' '+f.width+'w').join(', ') };
+    const original = images[slug]?.find(frame => frame.id === id);
+    if (!project || !original) throw new Error('Missing opening photograph ' + key);
+    const poster = original.files.find(file => file.width >= 768) || original.files.at(-1);
+    const path = './cover/cutouts/' + slug + '-' + id;
+    return {
+      href: homeUrl(slug) + '#photo-' + id, title: project.title, alt,
+      webp: path + '-480.webp', webpSet: path + '-480.webp 480w, ' + path + '-960.webp 960w',
+      original: './' + poster.webp,
+    };
   });
   const first = selections[0];
   return `<section class="opening" aria-labelledby="home-title">
-    <h1 id="home-title"><span>Cinìa</span> <i>Pietrocola</i></h1>
-    <div class="opening-notes"><p class="opening-role">Fashion stylist</p>
-      <div class="opening-edition">
-        <a class="cover-link" href="${first.href}" data-frame-link data-cursor="View" aria-label="View ${esc(first.title)}">
+    <div class="opening-copy">
+      <h1 id="home-title"><span>Cinìa</span> <i>Pietrocola</i></h1>
+      <div class="opening-meta"><p class="opening-role">Fashion stylist</p>
+        <p class="opening-location">Rio de Janeiro <span>/</span> São Paulo</p></div>
+    </div>
+    <div class="opening-edition">
+      <div class="opening-plane">
+        <a class="cover-link" href="${first.href}" data-transition-poster="${first.original}" data-frame-link data-cursor="View" aria-label="View ${esc(first.title)}">
           <span class="opening-mount" id="opening-photographs" data-transition-image>
-            <picture class="cover-print is-current"><source type="image/avif" srcset="${first.avifSet}" sizes="${sizes}">
-              <img src="${first.webp}" srcset="${first.webpSet}" sizes="${sizes}" width="${first.width}" height="${first.height}" alt="${esc(first.alt)}" fetchpriority="high" decoding="async"></picture>
-          </span></a>
+            <picture class="cover-print is-current"><img src="${first.webp}" srcset="${first.webpSet}" sizes="${sizes}" width="960" height="1200" alt="${esc(first.alt)}" fetchpriority="high" decoding="async"></picture>
+          </span>
+        </a>
         <button class="opening-control" type="button" aria-controls="opening-photographs" aria-label="Pause opening photographs" title="Pause opening photographs" hidden><span aria-hidden="true"></span></button>
-        <div class="intro-reel" hidden data-atlas="./cover/intro-atlas-400.webp" data-atlas-set="./cover/intro-atlas-400.webp 1200w, ./cover/intro-atlas-768.webp 2304w" aria-label="Portfolio introduction"><span class="intro-window" aria-hidden="true"></span><button type="button" class="intro-skip">Skip intro</button></div>
-      </div><p class="opening-location">Rio de Janeiro <span>/</span> São Paulo</p></div>
+        <div class="intro-reel" hidden data-atlas="./cover/figure-sequence.webp" style="--intro-frames:${selections.length}" aria-label="Portfolio introduction">
+          <span class="intro-window" aria-hidden="true"></span><button type="button" class="intro-skip">Skip intro</button>
+        </div>
+      </div>
+    </div>
     <script id="opening-frames" type="application/json">${json(selections)}</script>
   </section>`;
 }

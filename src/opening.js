@@ -21,31 +21,40 @@ export function rotateOpening(reduce) {
     const item = frames[next];
     const picture = document.createElement('picture');
     picture.className = 'cover-print is-current';
-    const source = document.createElement('source');
-    source.type = 'image/avif'; source.sizes = sizes; source.srcset = item.avifSet;
-    const img = new Image(); img.alt = item.alt; img.decoding = 'async'; img.sizes = source.sizes;
-    img.width = item.width; img.height = item.height;
-    picture.append(source,img); img.srcset = item.webpSet; img.src = item.webp;
+    const img = new Image(960,1200);
+    img.alt = item.alt;
+    img.decoding = 'async';
+    img.sizes = sizes;
+    img.srcset = item.webpSet;
+    img.src = item.webp;
+    picture.append(img);
     try { await img.decode(); } catch { schedule(); return; }
     if (serial !== version || !canRotate()) { schedule(); return; }
     const previous = mount.querySelector('.is-current');
-    // The incoming print is fully opaque. Only the outgoing print dissolves.
     previous.classList.remove('is-current');
     previous.setAttribute('aria-hidden','true');
-    mount.prepend(picture);
+    mount.append(picture);
     position = next;
     link.href = item.href;
+    link.dataset.transitionPoster = item.original;
     link.setAttribute('aria-label','View '+item.title);
-    const fade = previous.animate([{opacity:1},{opacity:0}],{duration:640,easing:'ease-in-out'});
+
+    // Sum the two premultiplied silhouettes for the dissolve, including overlaps.
+    mount.setAttribute('data-dissolving','');
+    const timing = { duration:640, easing:'ease-in-out', fill:'both' };
+    const incoming = picture.animate([{opacity:0},{opacity:1}],timing);
+    const outgoing = previous.animate([{opacity:1},{opacity:0}],timing);
     const finish = () => {
       if (finishTransition !== finish) return;
       finishTransition = undefined;
       previous.remove();
-      fade.cancel();
+      incoming.cancel();
+      outgoing.cancel();
+      mount.removeAttribute('data-dissolving');
       schedule();
     };
     finishTransition = finish;
-    fade.finished.then(finish,finish);
+    incoming.finished.then(finish,finish);
   }
   function syncControl() {
     control.hidden = reduce.matches || !!navigator.connection?.saveData;

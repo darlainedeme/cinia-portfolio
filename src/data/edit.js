@@ -12,4 +12,11 @@ export const chapters = {
   'bananarrara': { spread: 'folio', reverse: true, outlet: 'Bananarrara', frames: ['03', '01', '04'] },
 };
 
-export const openingFrames = ['a-face-in-colour/02', 'marina-sena/04', 'gq-hype/02', 'monte-das-oliveiras/01', 'arc/01'];
+// Each cutout links back to the photograph it came from.
+export const openingFrames = [
+  { key: 'bananarrara/03', alt: 'A fuchsia jacket and striped tie frame a woven clutch with an eye motif.' },
+  { key: 'numero-sport/07', alt: 'Lucas Pinheiro Braathen in an ivory stand-collar suit with a gold ear ornament.' },
+  { key: 'arc/04', alt: 'Andy Villela in a belted black jacket and sculptural necklace, photographed in monochrome.' },
+  { key: 'alma-partida/01', alt: 'A barefoot figure in white with fingerless lace gloves and red floral accents.' },
+  { key: 'gq-hype/06', alt: 'Lucas Pinheiro Braathen in an all-black suit, standing with one foot turned out.' },
+];

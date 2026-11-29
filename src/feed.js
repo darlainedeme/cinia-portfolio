@@ -72,8 +72,6 @@ function rollIntro() {
   sprite.className = 'intro-atlas';
   sprite.fetchPriority = 'low';
   sprite.decoding = 'async';
-  sprite.sizes = Math.ceil(edition.clientWidth * 3) + 'px';
-  sprite.srcset = intro.dataset.atlasSet;
   sprite.src = intro.dataset.atlas;
   sprite.decode().then(() => {
     const duration = Math.min(1210, deadline - performance.now() - 144);
