@@ -1,0 +1,1383 @@
+{
+  "alma-partida": [
+    {
+      "id": "01",
+      "alt": "Two barefoot figures in white and black flank a figure covered in red flowers on the shoreline.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        2000
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/alma-partida/01-320.webp",
+          "avif": "images/alma-partida/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/alma-partida/01-480.webp",
+          "avif": "images/alma-partida/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/alma-partida/01-768.webp",
+          "avif": "images/alma-partida/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/alma-partida/01-1200.webp",
+          "avif": "images/alma-partida/01-1200.avif"
+        },
+        {
+          "width": 2000,
+          "height": 1333,
+          "webp": "images/alma-partida/01-2000.webp",
+          "avif": "images/alma-partida/01-2000.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "Dancers in layered, brightly coloured looks lean across one another in front of a red-and-white wall.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1600
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/alma-partida/02-320.webp",
+          "avif": "images/alma-partida/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/alma-partida/02-480.webp",
+          "avif": "images/alma-partida/02-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/alma-partida/02-768.webp",
+          "avif": "images/alma-partida/02-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/alma-partida/02-1200.webp",
+          "avif": "images/alma-partida/02-1200.avif"
+        },
+        {
+          "width": 1600,
+          "height": 1066,
+          "webp": "images/alma-partida/02-1600.webp",
+          "avif": "images/alma-partida/02-1600.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "A model in a black bow-neck shirt and beret holds red anthuriums at the water’s edge.",
+      "width": 513,
+      "height": 681,
+      "widths": [
+        320,
+        480,
+        513
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 425,
+          "webp": "images/alma-partida/03-320.webp",
+          "avif": "images/alma-partida/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 637,
+          "webp": "images/alma-partida/03-480.webp",
+          "avif": "images/alma-partida/03-480.avif"
+        },
+        {
+          "width": 513,
+          "height": 681,
+          "webp": "images/alma-partida/03-513.webp",
+          "avif": "images/alma-partida/03-513.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "Dancers in grey, scarlet and lime reach around one another on a red plinth at the beach.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1600
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/alma-partida/04-320.webp",
+          "avif": "images/alma-partida/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/alma-partida/04-480.webp",
+          "avif": "images/alma-partida/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/alma-partida/04-768.webp",
+          "avif": "images/alma-partida/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/alma-partida/04-1200.webp",
+          "avif": "images/alma-partida/04-1200.avif"
+        },
+        {
+          "width": 1600,
+          "height": 1066,
+          "webp": "images/alma-partida/04-1600.webp",
+          "avif": "images/alma-partida/04-1600.avif"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "alt": "Two dancers in plum shorts and lime leggings lean back to back, arms opening toward the surf.",
+      "width": 4096,
+      "height": 2730,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1600
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 213,
+          "webp": "images/alma-partida/05-320.webp",
+          "avif": "images/alma-partida/05-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 320,
+          "webp": "images/alma-partida/05-480.webp",
+          "avif": "images/alma-partida/05-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 512,
+          "webp": "images/alma-partida/05-768.webp",
+          "avif": "images/alma-partida/05-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "webp": "images/alma-partida/05-1200.webp",
+          "avif": "images/alma-partida/05-1200.avif"
+        },
+        {
+          "width": 1600,
+          "height": 1066,
+          "webp": "images/alma-partida/05-1600.webp",
+          "avif": "images/alma-partida/05-1600.avif"
+        }
+      ]
+    }
+  ],
+  "a-face-in-colour": [
+    {
+      "id": "01",
+      "alt": "A bare-shouldered model wears metallic blue eye makeup and a sculpted wave of cobalt hair.",
+      "width": 3072,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/a-face-in-colour/01-320.webp",
+          "avif": "images/a-face-in-colour/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/a-face-in-colour/01-480.webp",
+          "avif": "images/a-face-in-colour/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/a-face-in-colour/01-768.webp",
+          "avif": "images/a-face-in-colour/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/a-face-in-colour/01-1200.webp",
+          "avif": "images/a-face-in-colour/01-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/a-face-in-colour/01-1440.webp",
+          "avif": "images/a-face-in-colour/01-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "A model with fine red brows crosses glossy scarlet gloves below a bare shoulder.",
+      "width": 3072,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/a-face-in-colour/02-320.webp",
+          "avif": "images/a-face-in-colour/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/a-face-in-colour/02-480.webp",
+          "avif": "images/a-face-in-colour/02-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/a-face-in-colour/02-768.webp",
+          "avif": "images/a-face-in-colour/02-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/a-face-in-colour/02-1200.webp",
+          "avif": "images/a-face-in-colour/02-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/a-face-in-colour/02-1440.webp",
+          "avif": "images/a-face-in-colour/02-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "An extreme close-up shows blue, green and violet glitter across glossy lips.",
+      "width": 1627,
+      "height": 2169,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/a-face-in-colour/03-320.webp",
+          "avif": "images/a-face-in-colour/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/a-face-in-colour/03-480.webp",
+          "avif": "images/a-face-in-colour/03-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/a-face-in-colour/03-768.webp",
+          "avif": "images/a-face-in-colour/03-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/a-face-in-colour/03-1200.webp",
+          "avif": "images/a-face-in-colour/03-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/a-face-in-colour/03-1440.webp",
+          "avif": "images/a-face-in-colour/03-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "A black-and-white portrait sets an oversized pale bow against the model’s shoulder.",
+      "width": 3072,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/a-face-in-colour/04-320.webp",
+          "avif": "images/a-face-in-colour/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/a-face-in-colour/04-480.webp",
+          "avif": "images/a-face-in-colour/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/a-face-in-colour/04-768.webp",
+          "avif": "images/a-face-in-colour/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/a-face-in-colour/04-1200.webp",
+          "avif": "images/a-face-in-colour/04-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/a-face-in-colour/04-1440.webp",
+          "avif": "images/a-face-in-colour/04-1440.avif"
+        }
+      ]
+    }
+  ],
+  "monte-das-oliveiras": [
+    {
+      "id": "01",
+      "alt": "Green gemstone rings and a pendant echo a dark green bodice beneath a white ruffled collar.",
+      "width": 3072,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/monte-das-oliveiras/01-320.webp",
+          "avif": "images/monte-das-oliveiras/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/monte-das-oliveiras/01-480.webp",
+          "avif": "images/monte-das-oliveiras/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/monte-das-oliveiras/01-768.webp",
+          "avif": "images/monte-das-oliveiras/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/monte-das-oliveiras/01-1200.webp",
+          "avif": "images/monte-das-oliveiras/01-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/monte-das-oliveiras/01-1440.webp",
+          "avif": "images/monte-das-oliveiras/01-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "A model in olive velvet and lace gloves studies a hand mirror from a patterned sofa.",
+      "width": 3072,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/monte-das-oliveiras/02-320.webp",
+          "avif": "images/monte-das-oliveiras/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/monte-das-oliveiras/02-480.webp",
+          "avif": "images/monte-das-oliveiras/02-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/monte-das-oliveiras/02-768.webp",
+          "avif": "images/monte-das-oliveiras/02-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/monte-das-oliveiras/02-1200.webp",
+          "avif": "images/monte-das-oliveiras/02-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/monte-das-oliveiras/02-1440.webp",
+          "avif": "images/monte-das-oliveiras/02-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "Seen from behind, a dark headdress frames a twisted bun, a green necklace and a gold brocade back.",
+      "width": 666,
+      "height": 832,
+      "widths": [
+        320,
+        480,
+        666
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/monte-das-oliveiras/03-320.webp",
+          "avif": "images/monte-das-oliveiras/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/monte-das-oliveiras/03-480.webp",
+          "avif": "images/monte-das-oliveiras/03-480.avif"
+        },
+        {
+          "width": 666,
+          "height": 832,
+          "webp": "images/monte-das-oliveiras/03-666.webp",
+          "avif": "images/monte-das-oliveiras/03-666.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "A translucent white veil embroidered with leafy branches falls over a model carrying an olive sprig.",
+      "width": 3072,
+      "height": 4096,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/monte-das-oliveiras/04-320.webp",
+          "avif": "images/monte-das-oliveiras/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/monte-das-oliveiras/04-480.webp",
+          "avif": "images/monte-das-oliveiras/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/monte-das-oliveiras/04-768.webp",
+          "avif": "images/monte-das-oliveiras/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/monte-das-oliveiras/04-1200.webp",
+          "avif": "images/monte-das-oliveiras/04-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/monte-das-oliveiras/04-1440.webp",
+          "avif": "images/monte-das-oliveiras/04-1440.avif"
+        }
+      ]
+    }
+  ],
+  "arc": [
+    {
+      "id": "01",
+      "alt": "A platinum-haired model wears a white, square-shouldered jacket with a thick black chain collar.",
+      "width": 1440,
+      "height": 1920,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/arc/01-320.webp",
+          "avif": "images/arc/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/arc/01-480.webp",
+          "avif": "images/arc/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/arc/01-768.webp",
+          "avif": "images/arc/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/arc/01-1200.webp",
+          "avif": "images/arc/01-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/arc/01-1440.webp",
+          "avif": "images/arc/01-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "A strand of black spikes winds over a tattooed thigh and around a black boot.",
+      "width": 1440,
+      "height": 1918,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 426,
+          "webp": "images/arc/02-320.webp",
+          "avif": "images/arc/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 639,
+          "webp": "images/arc/02-480.webp",
+          "avif": "images/arc/02-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1023,
+          "webp": "images/arc/02-768.webp",
+          "avif": "images/arc/02-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1598,
+          "webp": "images/arc/02-1200.webp",
+          "avif": "images/arc/02-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1918,
+          "webp": "images/arc/02-1440.webp",
+          "avif": "images/arc/02-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "Black chains cross long pale hair above the open back of a sheer black jacket.",
+      "width": 1440,
+      "height": 1920,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/arc/03-320.webp",
+          "avif": "images/arc/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/arc/03-480.webp",
+          "avif": "images/arc/03-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/arc/03-768.webp",
+          "avif": "images/arc/03-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/arc/03-1200.webp",
+          "avif": "images/arc/03-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/arc/03-1440.webp",
+          "avif": "images/arc/03-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "In black and white, a model faces the camera in a belted black jacket and a textured bib necklace.",
+      "width": 1440,
+      "height": 1920,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 427,
+          "webp": "images/arc/04-320.webp",
+          "avif": "images/arc/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 640,
+          "webp": "images/arc/04-480.webp",
+          "avif": "images/arc/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "webp": "images/arc/04-768.webp",
+          "avif": "images/arc/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1600,
+          "webp": "images/arc/04-1200.webp",
+          "avif": "images/arc/04-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1920,
+          "webp": "images/arc/04-1440.webp",
+          "avif": "images/arc/04-1440.avif"
+        }
+      ]
+    }
+  ],
+  "marina-sena": [
+    {
+      "id": "01",
+      "alt": "Marina Sena turns on the grass as a bronze printed dress sweeps through the light.",
+      "width": 1440,
+      "height": 1802,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/marina-sena/01-320.webp",
+          "avif": "images/marina-sena/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/marina-sena/01-480.webp",
+          "avif": "images/marina-sena/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/marina-sena/01-768.webp",
+          "avif": "images/marina-sena/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1502,
+          "webp": "images/marina-sena/01-1200.webp",
+          "avif": "images/marina-sena/01-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1802,
+          "webp": "images/marina-sena/01-1440.webp",
+          "avif": "images/marina-sena/01-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "Marina Sena lies between exposed tree roots in a pale green dress with a curling leaf print.",
+      "width": 1440,
+      "height": 1802,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/marina-sena/02-320.webp",
+          "avif": "images/marina-sena/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/marina-sena/02-480.webp",
+          "avif": "images/marina-sena/02-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/marina-sena/02-768.webp",
+          "avif": "images/marina-sena/02-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1502,
+          "webp": "images/marina-sena/02-1200.webp",
+          "avif": "images/marina-sena/02-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1802,
+          "webp": "images/marina-sena/02-1440.webp",
+          "avif": "images/marina-sena/02-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "Marina Sena’s black pleated look is framed by broad green leaves lit from above.",
+      "width": 1440,
+      "height": 1802,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/marina-sena/03-320.webp",
+          "avif": "images/marina-sena/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/marina-sena/03-480.webp",
+          "avif": "images/marina-sena/03-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/marina-sena/03-768.webp",
+          "avif": "images/marina-sena/03-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1502,
+          "webp": "images/marina-sena/03-1200.webp",
+          "avif": "images/marina-sena/03-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1802,
+          "webp": "images/marina-sena/03-1440.webp",
+          "avif": "images/marina-sena/03-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "Marina Sena reclines on a wooden bench in turquoise, with a long panel of fabric spilling to the pavement.",
+      "width": 1440,
+      "height": 1802,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/marina-sena/04-320.webp",
+          "avif": "images/marina-sena/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/marina-sena/04-480.webp",
+          "avif": "images/marina-sena/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/marina-sena/04-768.webp",
+          "avif": "images/marina-sena/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1502,
+          "webp": "images/marina-sena/04-1200.webp",
+          "avif": "images/marina-sena/04-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1802,
+          "webp": "images/marina-sena/04-1440.webp",
+          "avif": "images/marina-sena/04-1440.avif"
+        }
+      ]
+    }
+  ],
+  "gq-hype": [
+    {
+      "id": "01",
+      "alt": "Lucas Pinheiro reclines in an open green checked suit beneath the yellow GQ Hype masthead.",
+      "width": 2250,
+      "height": 2815,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/gq-hype/01-320.webp",
+          "avif": "images/gq-hype/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/gq-hype/01-480.webp",
+          "avif": "images/gq-hype/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/gq-hype/01-768.webp",
+          "avif": "images/gq-hype/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1501,
+          "webp": "images/gq-hype/01-1200.webp",
+          "avif": "images/gq-hype/01-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1802,
+          "webp": "images/gq-hype/01-1440.webp",
+          "avif": "images/gq-hype/01-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "Lucas Pinheiro sits barefoot before white curtains, wrapped in a voluminous white coat.",
+      "width": 2250,
+      "height": 2815,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/gq-hype/02-320.webp",
+          "avif": "images/gq-hype/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/gq-hype/02-480.webp",
+          "avif": "images/gq-hype/02-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/gq-hype/02-768.webp",
+          "avif": "images/gq-hype/02-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1501,
+          "webp": "images/gq-hype/02-1200.webp",
+          "avif": "images/gq-hype/02-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1802,
+          "webp": "images/gq-hype/02-1440.webp",
+          "avif": "images/gq-hype/02-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "Lucas Pinheiro leans beneath a painted bouquet in a pale bucket hat, khaki jacket and shorts.",
+      "width": 2250,
+      "height": 2815,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/gq-hype/03-320.webp",
+          "avif": "images/gq-hype/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/gq-hype/03-480.webp",
+          "avif": "images/gq-hype/03-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/gq-hype/03-768.webp",
+          "avif": "images/gq-hype/03-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1501,
+          "webp": "images/gq-hype/03-1200.webp",
+          "avif": "images/gq-hype/03-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1802,
+          "webp": "images/gq-hype/03-1440.webp",
+          "avif": "images/gq-hype/03-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "Lucas Pinheiro lounges in a cream armchair wearing a pink shirt and glossy pink waistcoat.",
+      "width": 2250,
+      "height": 2815,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/gq-hype/04-320.webp",
+          "avif": "images/gq-hype/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/gq-hype/04-480.webp",
+          "avif": "images/gq-hype/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/gq-hype/04-768.webp",
+          "avif": "images/gq-hype/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1501,
+          "webp": "images/gq-hype/04-1200.webp",
+          "avif": "images/gq-hype/04-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1802,
+          "webp": "images/gq-hype/04-1440.webp",
+          "avif": "images/gq-hype/04-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "alt": "Lucas Pinheiro reclines against white upholstery in a white tank, black shorts and an open black jacket.",
+      "width": 2250,
+      "height": 2815,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/gq-hype/05-320.webp",
+          "avif": "images/gq-hype/05-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 601,
+          "webp": "images/gq-hype/05-480.webp",
+          "avif": "images/gq-hype/05-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 961,
+          "webp": "images/gq-hype/05-768.webp",
+          "avif": "images/gq-hype/05-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1501,
+          "webp": "images/gq-hype/05-1200.webp",
+          "avif": "images/gq-hype/05-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1802,
+          "webp": "images/gq-hype/05-1440.webp",
+          "avif": "images/gq-hype/05-1440.avif"
+        }
+      ]
+    }
+  ],
+  "bananarrara": [
+    {
+      "id": "01",
+      "alt": "Two eye-shaped rings look out from palms held across a model’s face above a black jacket.",
+      "width": 1440,
+      "height": 1800,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/bananarrara/01-320.webp",
+          "avif": "images/bananarrara/01-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/bananarrara/01-480.webp",
+          "avif": "images/bananarrara/01-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/bananarrara/01-768.webp",
+          "avif": "images/bananarrara/01-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/bananarrara/01-1200.webp",
+          "avif": "images/bananarrara/01-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1800,
+          "webp": "images/bananarrara/01-1440.webp",
+          "avif": "images/bananarrara/01-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "alt": "A red eye ring sits beside a snakeskin-patterned boot, an open white shirt and olive trousers.",
+      "width": 1440,
+      "height": 1800,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/bananarrara/02-320.webp",
+          "avif": "images/bananarrara/02-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/bananarrara/02-480.webp",
+          "avif": "images/bananarrara/02-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/bananarrara/02-768.webp",
+          "avif": "images/bananarrara/02-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/bananarrara/02-1200.webp",
+          "avif": "images/bananarrara/02-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1800,
+          "webp": "images/bananarrara/02-1440.webp",
+          "avif": "images/bananarrara/02-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "alt": "A model in a fuchsia jacket and striped tie holds a woven clutch with an eye motif against stacked crates.",
+      "width": 1440,
+      "height": 1800,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/bananarrara/03-320.webp",
+          "avif": "images/bananarrara/03-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/bananarrara/03-480.webp",
+          "avif": "images/bananarrara/03-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/bananarrara/03-768.webp",
+          "avif": "images/bananarrara/03-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/bananarrara/03-1200.webp",
+          "avif": "images/bananarrara/03-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1800,
+          "webp": "images/bananarrara/03-1440.webp",
+          "avif": "images/bananarrara/03-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "alt": "Two models pose against drinks crates in a tan suit and a pale shirtdress with a striped tie.",
+      "width": 1440,
+      "height": 1800,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/bananarrara/04-320.webp",
+          "avif": "images/bananarrara/04-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/bananarrara/04-480.webp",
+          "avif": "images/bananarrara/04-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/bananarrara/04-768.webp",
+          "avif": "images/bananarrara/04-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/bananarrara/04-1200.webp",
+          "avif": "images/bananarrara/04-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1800,
+          "webp": "images/bananarrara/04-1440.webp",
+          "avif": "images/bananarrara/04-1440.avif"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "alt": "At a green table, models in dark glasses display rings shaped like an eye, a banana and a fried egg.",
+      "width": 1440,
+      "height": 1800,
+      "widths": [
+        320,
+        480,
+        768,
+        1200,
+        1440
+      ],
+      "files": [
+        {
+          "width": 320,
+          "height": 400,
+          "webp": "images/bananarrara/05-320.webp",
+          "avif": "images/bananarrara/05-320.avif"
+        },
+        {
+          "width": 480,
+          "height": 600,
+          "webp": "images/bananarrara/05-480.webp",
+          "avif": "images/bananarrara/05-480.avif"
+        },
+        {
+          "width": 768,
+          "height": 960,
+          "webp": "images/bananarrara/05-768.webp",
+          "avif": "images/bananarrara/05-768.avif"
+        },
+        {
+          "width": 1200,
+          "height": 1500,
+          "webp": "images/bananarrara/05-1200.webp",
+          "avif": "images/bananarrara/05-1200.avif"
+        },
+        {
+          "width": 1440,
+          "height": 1800,
+          "webp": "images/bananarrara/05-1440.webp",
+          "avif": "images/bananarrara/05-1440.avif"
+        }
+      ]
+    }
+  ]
+}
