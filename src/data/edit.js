@@ -12,4 +12,4 @@ export const chapters = {
   'bananarrara': { spread: 'folio', reverse: true, outlet: 'Bananarrara', frames: ['03', '01', '04'] },
 };
 
-export const openingFrames = ['arc/01', 'a-face-in-colour/02', 'marina-sena/04', 'gq-hype/02', 'monte-das-oliveiras/01'];
+export const openingFrames = ['a-face-in-colour/02', 'marina-sena/04', 'gq-hype/02', 'monte-das-oliveiras/01', 'arc/01'];

@@ -45,14 +45,17 @@ function rollIntro() {
   const start = performance.now();
   const deadline = Math.min(start + 1660, 1890);
   if (deadline - start < 600) return;
+  const edition = intro.closest('.opening-edition');
+  const sprite = new Image();
   let finished = false;
   let timer;
   const stop = () => {
     if (finished) return;
     finished = true; clearTimeout(timer);
     intro.hidden = true;
-    intro.closest('.opening-edition').removeAttribute('data-intro');
-    intro.classList.remove('running','leaving');
+    sprite.remove();
+    edition.removeAttribute('data-intro');
+    intro.classList.remove('running');
     window.removeEventListener('scroll',stop);
     window.removeEventListener('pagehide',stop);
     window.removeEventListener('keydown',key);
@@ -65,17 +68,21 @@ function rollIntro() {
   reduce.addEventListener('change',stop);
   intro.querySelector('button').addEventListener('click',stop,{ once:true });
   timer = setTimeout(stop, Math.max(0,deadline - performance.now()));
-  const sprite = new Image();
+  sprite.alt = '';
+  sprite.className = 'intro-atlas';
   sprite.fetchPriority = 'low';
-  sprite.src = new URL(intro.dataset.strip,document.baseURI).href;
+  sprite.decoding = 'async';
+  sprite.sizes = Math.ceil(edition.clientWidth * 3) + 'px';
+  sprite.srcset = intro.dataset.atlasSet;
+  sprite.src = intro.dataset.atlas;
   sprite.decode().then(() => {
     const duration = Math.min(1210, deadline - performance.now() - 144);
     if (finished || duration < 580 || scrollY > 8) { stop(); return; }
-    intro.querySelector('.intro-strip').style.backgroundImage = 'url("' + sprite.src + '")';
+    intro.querySelector('.intro-window').append(sprite);
     intro.style.setProperty('--reel-duration',duration + 'ms');
-    intro.hidden = false; intro.closest('.opening-edition').setAttribute('data-intro',''); intro.classList.add('running');
+    intro.hidden = false; edition.setAttribute('data-intro',''); intro.classList.add('running');
     clearTimeout(timer);
-    timer = setTimeout(() => { intro.classList.add('leaving'); timer = setTimeout(stop,124); },duration);
+    timer = setTimeout(stop,duration + 124);
   }).catch(stop);
 }
 

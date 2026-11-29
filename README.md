@@ -65,7 +65,7 @@ For the local delivery ZIP, extract it before opening any files. The private app
 | WebP and AVIF photographs | `public/images/` |
 | Three muted film excerpts and posters | `public/film/` and `src/data/films.js` |
 | Chapter selections, spread layouts and five opening photographs | `src/data/edit.js` |
-| Nine-frame intro strip | `public/cover/` |
+| Responsive nine-frame intro images | `public/cover/` |
 | Small inline photographic previews | `src/data/feed-hints.json` |
 | Home, standalone Index and project page layouts | `scripts/home.mjs` and `scripts/render-pages.mjs` |
 | Navigation, footer and shared markup | `scripts/layout.mjs` |

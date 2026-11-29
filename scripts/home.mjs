@@ -6,13 +6,15 @@ const homeUrl = slug => './work/' + slug + '/';
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c');
 
 function cover(projects, images) {
+  const sizes = '(max-width: 759px) min(83vw, 52svh, 29rem), min(48vw, 45svh, 42rem)';
   const selections = openingFrames.map(key => {
     const [slug,id] = key.split('/');
     const project = projects.find(p => p.slug === slug);
     const frame = images[slug].find(f => f.id === id);
-    const files = frame.files.filter(f => f.width <= 480);
+    const files = frame.files;
+    const fallback = files.find(f => f.width >= 768) || files.at(-1);
     return { href: homeUrl(slug) + '#photo-' + id, title: project.title, alt: frame.alt,
-      width: frame.width, height: frame.height, webp: './' + files[0].webp,
+      width: frame.width, height: frame.height, webp: './' + fallback.webp,
       webpSet: files.map(f => './'+f.webp+' '+f.width+'w').join(', '),
       avifSet: files.map(f => './'+f.avif+' '+f.width+'w').join(', ') };
   });
@@ -22,12 +24,12 @@ function cover(projects, images) {
     <div class="opening-notes"><p class="opening-role">Fashion stylist</p>
       <div class="opening-edition">
         <a class="cover-link" href="${first.href}" data-frame-link data-cursor="View" aria-label="View ${esc(first.title)}">
-          <span class="opening-mount" data-transition-image>
-            <picture class="cover-print is-current"><source type="image/avif" srcset="${first.avifSet}" sizes="(min-width: 760px) 150px, 98px">
-              <img src="${first.webp}" srcset="${first.webpSet}" sizes="(min-width: 760px) 150px, 98px" width="${first.width}" height="${first.height}" alt="${esc(first.alt)}" fetchpriority="high" decoding="async"></picture>
+          <span class="opening-mount" id="opening-photographs" data-transition-image>
+            <picture class="cover-print is-current"><source type="image/avif" srcset="${first.avifSet}" sizes="${sizes}">
+              <img src="${first.webp}" srcset="${first.webpSet}" sizes="${sizes}" width="${first.width}" height="${first.height}" alt="${esc(first.alt)}" fetchpriority="high" decoding="async"></picture>
           </span></a>
-        <button class="opening-control" type="button" aria-label="Pause opening photographs" hidden><span aria-hidden="true"></span></button>
-        <div class="intro-reel" hidden data-strip="./cover/intro-strip.webp" aria-label="Portfolio introduction"><span class="intro-window" aria-hidden="true"><span class="intro-strip"></span></span><button type="button" class="intro-skip">Skip intro</button></div>
+        <button class="opening-control" type="button" aria-controls="opening-photographs" aria-label="Pause opening photographs" title="Pause opening photographs" hidden><span aria-hidden="true"></span></button>
+        <div class="intro-reel" hidden data-atlas="./cover/intro-atlas-400.webp" data-atlas-set="./cover/intro-atlas-400.webp 1200w, ./cover/intro-atlas-768.webp 2304w" aria-label="Portfolio introduction"><span class="intro-window" aria-hidden="true"></span><button type="button" class="intro-skip">Skip intro</button></div>
       </div><p class="opening-location">Rio de Janeiro <span>/</span> São Paulo</p></div>
     <script id="opening-frames" type="application/json">${json(selections)}</script>
   </section>`;
